@@ -1,0 +1,13 @@
+# Inference backend for the Voronoi buckling viewer.
+# scikit-learn MUST match the version the ANN was pickled with (1.7.2);
+# newer versions fail at predict() with an AttributeError in SimpleImputer.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0
+scikit-learn==1.7.2
+joblib
+numpy
+scipy
+pandas
+matplotlib  # imported by train_cnn_mode_shape.py (reused for ConditionalCNN)
+fastapi
+uvicorn
